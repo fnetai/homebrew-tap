@@ -1,110 +1,110 @@
 class Fnet < Formula
   desc "Flownet CLI - development framework that separates Core from Layers"
   homepage "https://github.com/fnetai/cli"
-  version "1.22.0"
+  version "1.23.0"
   license "MIT"
 
   resource "templates" do
-    url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnet-templates.tar.gz"
-    sha256 "dac1a2d48dc05543a34cd4cd33993dd0da6c9162ef7c7b67e04dfc27d5394e68"
+    url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnet-templates.tar.gz"
+    sha256 "317ddad2cee0b9da9c404f37f1ee906db7a91b41940884f07067d05aa7f06c7b"
   end
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fnetai/cli/releases/download/v1.22.0/frun-darwin-arm64.tar.gz"
-      sha256 "c956b84f73ed9d968d7890c530af00927db5ccf87e00fd3e98afebe88d95312c"
+      url "https://github.com/fnetai/cli/releases/download/v1.23.0/frun-darwin-arm64.tar.gz"
+      sha256 "50ef543df0eba0f47cd6bc09211a63044cd54cb570ecbff86dbb76de0f64bdc8"
 
       resource "fbin" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fbin-darwin-arm64.tar.gz"
-        sha256 "e48d155700000ba571d6b7f4b2b034a56ab1254dc96fda8d361bded29594d5de"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fbin-darwin-arm64.tar.gz"
+        sha256 "3746e89b32517ca1ca0838b5240678b1de8405ccadfe5979b065bed63f90f48a"
       end
 
       resource "fservice" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fservice-darwin-arm64.tar.gz"
-        sha256 "848086324ec6a19aaf350e06619cd3802849c0b29a8fada12bc29f20dbda4e90"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fservice-darwin-arm64.tar.gz"
+        sha256 "d52a4edeaa4f77d1e8d3fc165c91a6ddf4fe2c43dc4ea009df26be58fdbc1c1c"
       end
 
       resource "fnode" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnode-darwin-arm64.tar.gz"
-        sha256 "b8e1a8c8e3dbcc6d0401e1017d75d0a9900cc1335634f3527dc3146bcd017e57"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnode-darwin-arm64.tar.gz"
+        sha256 "1690fc3272337aa9d5ab4f387cc2a0ef39bc888728e548724d87be2a42ff52e3"
       end
 
       resource "fnet-cli" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnet-darwin-arm64.tar.gz"
-        sha256 "a3423a8f2e7a27c607a171f4dea89d24ecabcd2f4e233f1ddc2c9f684d96815d"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnet-darwin-arm64.tar.gz"
+        sha256 "158e0664caf5a667431e071d938fc95c1471002b9cc9832a879c1fe18345afd3"
       end
     else
-      url "https://github.com/fnetai/cli/releases/download/v1.22.0/frun-darwin-x64.tar.gz"
-      sha256 "2b693d8985b664dce1082c5c576df57fba470030b1188a561ff5de102b6d095d"
+      url "https://github.com/fnetai/cli/releases/download/v1.23.0/frun-darwin-x64.tar.gz"
+      sha256 "d3eabc3982d82a8bf3b114a78c240cef27f67e3a5f0c2fc39747063353884ae4"
 
       resource "fbin" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fbin-darwin-x64.tar.gz"
-        sha256 "fd74a16082f113fbfc173bcb97ab75067934f2741fc2c7bd64ac7781a38ec92e"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fbin-darwin-x64.tar.gz"
+        sha256 "d2b82e9036e126699836bf5a2f52851e5bc64b398cab76b476d993b89e826335"
       end
 
       resource "fservice" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fservice-darwin-x64.tar.gz"
-        sha256 "0e4e8056e82e15e32bbcd6762548b0709510535210c8eb85521c8c3d4833d460"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fservice-darwin-x64.tar.gz"
+        sha256 "0eb51eff2fd88106da67b216b01ab32b07bcf5aa27ff3717af86952801aef488"
       end
 
       resource "fnode" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnode-darwin-x64.tar.gz"
-        sha256 "385c08fd533696422944da0d3ef9e725579593a3410f9f23ea698d34eb8d2fda"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnode-darwin-x64.tar.gz"
+        sha256 "af421a8f33428a07ddaef1ac831c1fb2d31b227d64c25148fe364adef688f631"
       end
 
       resource "fnet-cli" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnet-darwin-x64.tar.gz"
-        sha256 "fbbba4f34cc00d5c01b3851e1731b40fe8068f6e1fcb16ae43d428f54db914f0"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnet-darwin-x64.tar.gz"
+        sha256 "ddc66e28252d2bd59e214db3a92c364fa923b087d49d310d61f0fd529171d032"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/fnetai/cli/releases/download/v1.22.0/frun-linux-arm64.tar.gz"
-      sha256 "43820e69a5054f523c607bf9c713fb5cbe4ad5064152b223a848c410ac7ec6c5"
+      url "https://github.com/fnetai/cli/releases/download/v1.23.0/frun-linux-arm64.tar.gz"
+      sha256 "bf975a703ee55940157c0c05f8400dd07dd35f872492175ebc4aa81d88631bb9"
 
       resource "fbin" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fbin-linux-arm64.tar.gz"
-        sha256 "6375d1667cca7953f994c4cd92afd8649b8f5740de79a6b121ce4a9231f1620b"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fbin-linux-arm64.tar.gz"
+        sha256 "0741546dca4b750cfb1159d64240cfb6bf394e16c1e0d90af421254bb6114cdf"
       end
 
       resource "fservice" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fservice-linux-arm64.tar.gz"
-        sha256 "a035a9f12f452205fd9c4f1c34b99b070a64a86fe523824fc54311273bd2a55a"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fservice-linux-arm64.tar.gz"
+        sha256 "c0855cde9e0aba2306a67374f1be533f31026e09782b8e34bc66e171308528f4"
       end
 
       resource "fnode" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnode-linux-arm64.tar.gz"
-        sha256 "30034d3bdde88fe8d41dd2c6659470034e33b54ab0ec1a9431287bca8887b500"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnode-linux-arm64.tar.gz"
+        sha256 "ab8a55bcc5669c20399250e44418ab2448cc1e5789a563a1574984781c29e466"
       end
 
       resource "fnet-cli" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnet-linux-arm64.tar.gz"
-        sha256 "46fd47d1b32e77773977977749483615eba01e4d8e8a3e152814a3f7d59c1de4"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnet-linux-arm64.tar.gz"
+        sha256 "66cdff8ff51e45226f19ea6f60910728cad0e8fb50775af28fee39564b3c2803"
       end
     else
-      url "https://github.com/fnetai/cli/releases/download/v1.22.0/frun-linux-x64.tar.gz"
-      sha256 "449ee61101636569692559a3a8f2dd11b9d7fd5e62aaf9603a05756900477fcb"
+      url "https://github.com/fnetai/cli/releases/download/v1.23.0/frun-linux-x64.tar.gz"
+      sha256 "7989043f52e1bd90293cab4266c4177cb1f4556b062dac1183570c92c757e605"
 
       resource "fbin" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fbin-linux-x64.tar.gz"
-        sha256 "bad4da3dfe521f92b982314e659742e209ce025a539f9327eff6abada85e982f"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fbin-linux-x64.tar.gz"
+        sha256 "2848ee37fe1a800c37a531005b0453f2c0ef1fe555af55f24f69d0c49296f5a2"
       end
 
       resource "fservice" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fservice-linux-x64.tar.gz"
-        sha256 "a6e12453de0c1bdd98003e6036ca78e30f8ab28f845aaddf3101e6243275b2c5"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fservice-linux-x64.tar.gz"
+        sha256 "0bb497f09d3aadf61b5a332e51096483c0c6b90722cd3a70f118aa94c7c566a6"
       end
 
       resource "fnode" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnode-linux-x64.tar.gz"
-        sha256 "cfbf56d57fd97f5c5121b752b945d690e06709c5b9c8936e67b199ee2cb5e0cf"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnode-linux-x64.tar.gz"
+        sha256 "ac30a9f2d13ebfb5b89a281fded67fb0b1903a119bc5b01747e5a8cd7704728c"
       end
 
       resource "fnet-cli" do
-        url "https://github.com/fnetai/cli/releases/download/v1.22.0/fnet-linux-x64.tar.gz"
-        sha256 "f51b233324a6629f77df6da62369e0232981e7f1f5e9fdac7d0f3fa7f520252a"
+        url "https://github.com/fnetai/cli/releases/download/v1.23.0/fnet-linux-x64.tar.gz"
+        sha256 "405c8bb5b13bbb0f2da479c305a71637efe893a6b8b2652f8780316bc36e6980"
       end
     end
   end
