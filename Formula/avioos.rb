@@ -24,6 +24,8 @@ class Avioos < Formula
     end
   end
 
+  preserve_rpath
+
   def install
     if OS.mac?
       # DI15: Homebrew's UnpackStrategy::Zip strips the single top-level avioos.app/ folder;
