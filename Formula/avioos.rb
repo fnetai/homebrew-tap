@@ -1,26 +1,26 @@
-# Generated from release.json for avioos 0.1.0-beta.15 (beta).
+# Generated from release.json for avioos 0.1.0-beta.16 (beta).
 # Tap: brew install fnetai/tap/avioos
 class Avioos < Formula
   desc "Small home cloud OS powered by Atom"
   homepage "https://github.com/fnetai/atom"
-  version "0.1.0-beta.15"
+  version "0.1.0-beta.16"
   license "MIT"
 
   on_macos do
     depends_on macos: :tahoe
     depends_on arch: :arm64
-    url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.15/avioos-darwin-arm64.zip"
-    sha256 "de2bb63e6c744882a439d48496320d0a4d1038661e1d33ca593544e1b2194ab8"
+    url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.16/avioos-darwin-arm64.zip"
+    sha256 "79c3dc7f4180c3b29835996cbfb6a29becf3093679f77ace136e9cf2e3d253fb"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.15/avioos-linux-arm64.gz"
-      sha256 "3a6d94a36ed8253ae2e7bf2f08f78ddb96ac7815a24318f43560d7d34b49f52f"
+      url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.16/avioos-linux-arm64.gz"
+      sha256 "9bd390a0a09dea757ba87dfe55c62ae291f59564ab202881da6e04309e3df2c4"
     end
     on_intel do
-      url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.15/avioos-linux-x64.gz"
-      sha256 "d06ae222407db007cd7743281a2c27ae4c8e5f2ca2ee13fb87f138295d71245f"
+      url "https://github.com/fnetai/atom/releases/download/v0.1.0-beta.16/avioos-linux-x64.gz"
+      sha256 "3436e3bbb6c1e4fdc7a32402af2a6db3f655042790c53941da37b4dbaeede098"
     end
   end
 
